@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=Only Viewer
+Comment=Fast and lightweight image and photo viewer
+Exec=onlyviewer %f
+Icon=onlyviewer
+Terminal=false
+Categories=Graphics;Viewer;Photography;
+MimeType=image/png;image/jpeg;image/webp;image/gif;image/apng;image/svg+xml;image/tiff;image/bmp;image/avif;image/heic;image/heif;
+StartupNotify=true
